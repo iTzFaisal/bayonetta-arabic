@@ -1,0 +1,239 @@
+{
+ "0": {
+  "en": "Change storage device",
+  "ar": "تغيير جهاز التخزين"
+ },
+ "1": {
+  "en": "Delete game data",
+  "ar": "حذف بيانات الحفظ"
+ },
+ "2": {
+  "en": "Corrupt Data",
+  "ar": "بيانات تالفة"
+ },
+ "3": {
+  "en": "LOAD GAME",
+  "ar": "تحميل"
+ },
+ "4": {
+  "en": "CHAPTER SELECT",
+  "ar": "اختيار الفصل"
+ },
+ "5": {
+  "en": "Saving",
+  "ar": "جارٍ الحفظ"
+ },
+ "6": {
+  "en": "SAVE DATA",
+  "ar": "حفظ البيانات"
+ },
+ "7": {
+  "en": "No storage device selected.",
+  "ar": "لم يتم اختيار|جهاز تخزين.",
+  "align": "c"
+ },
+ "8": {
+  "en": "CHARACTER SELECT",
+  "ar": "اختيار الشخصية"
+ },
+ "9": {
+  "en": "PLAY HISTORY",
+  "ar": "سجل اللعب"
+ },
+ "42": {
+  "en": "The Vestibule",
+  "ar": "الردهة"
+ },
+ "43": {
+  "en": "The Angel's Metropolis",
+  "ar": "حاضرة الملائكة"
+ },
+ "44": {
+  "en": "Vigrid, City of Déjà Vu",
+  "ar": "فيغريد، مدينة الديجافو"
+ },
+ "45": {
+  "en": "The Burning Ground",
+  "ar": "الأرض المحترقة"
+ },
+ "46": {
+  "en": "The Cardinal Virtue of Fortitude",
+  "ar": "فضيلة الشجاعة الأساسية"
+ },
+ "47": {
+  "en": "The Lost Holy Grounds",
+  "ar": "الأراضي المقدسة المفقودة"
+ },
+ "48": {
+  "en": "The Gates of Paradise",
+  "ar": "بوابات الفردوس"
+ },
+ "49": {
+  "en": "The Cardinal Virtue of Temperance",
+  "ar": "فضيلة الاعتدال الأساسية"
+ },
+ "50": {
+  "en": "Route 666",
+  "ar": "الطريق 666"
+ },
+ "51": {
+  "en": "Paradiso-A Remembrance of Time",
+  "ar": "باراديسو - ذكرى الزمن"
+ },
+ "52": {
+  "en": "Paradiso-A Sea of Stars",
+  "ar": "باراديسو - بحر النجوم"
+ },
+ "53": {
+  "en": "The Cardinal Virtue of Justice",
+  "ar": "فضيلة العدالة الأساسية"
+ },
+ "54": {
+  "en": "The Broken Sky",
+  "ar": "السماء المحطمة"
+ },
+ "55": {
+  "en": "The Cardinal Virtue of Prudence",
+  "ar": "فضيلة الحكمة الأساسية"
+ },
+ "56": {
+  "en": "Isla Del Sol",
+  "ar": "جزيرة الشمس"
+ },
+ "57": {
+  "en": "A Tower to Truth",
+  "ar": "برج نحو الحقيقة"
+ },
+ "58": {
+  "en": "The Lumen Sage",
+  "ar": "حكيم لومن"
+ },
+ "59": {
+  "en": "Requiem",
+  "ar": "قداس الموتى"
+ },
+ "60": {
+  "en": "Angel Slayer",
+  "ar": "قاتل الملائكة"
+ },
+ "61": {
+  "en": "The Witch Hunts",
+  "ar": "مطاردة الساحرات"
+ },
+ "62": {
+  "en": "P",
+  "ar": "م"
+ },
+ "79": {
+  "en": "E",
+  "ar": "خ"
+ },
+ "80": {
+  "en": "LC",
+  "ar": "ف.م"
+ },
+ "81": {
+  "en": "RT",
+  "ar": "ر.ذ"
+ },
+ "82": {
+  "en": "ALL",
+  "ar": "الكل"
+ },
+ "135": {
+  "en": "The Vestibule",
+  "ar": "الردهة"
+ },
+ "136": {
+  "en": "The Angel's Metropolis",
+  "ar": "حاضرة الملائكة"
+ },
+ "137": {
+  "en": "Vigrid, City of Déjà Vu",
+  "ar": "فيغريد، مدينة الديجافو"
+ },
+ "138": {
+  "en": "The Burning Ground",
+  "ar": "الأرض المحترقة"
+ },
+ "139": {
+  "en": "The Lost Holy Grounds",
+  "ar": "الأراضي المقدسة المفقودة"
+ },
+ "140": {
+  "en": "The Gates of Paradise",
+  "ar": "بوابات الفردوس"
+ },
+ "141": {
+  "en": "The Cardinal Virtue of Temperance",
+  "ar": "فضيلة الاعتدال الأساسية"
+ },
+ "142": {
+  "en": "Route 666",
+  "ar": "الطريق 666"
+ },
+ "143": {
+  "en": "Paradiso-A Remembrance of Time",
+  "ar": "باراديسو - ذكرى الزمن"
+ },
+ "144": {
+  "en": "Paradiso-A Sea of Stars",
+  "ar": "باراديسو - بحر النجوم"
+ },
+ "145": {
+  "en": "The Cardinal Virtue of Justice",
+  "ar": "فضيلة العدالة الأساسية"
+ },
+ "146": {
+  "en": "The Broken Sky",
+  "ar": "السماء المحطمة"
+ },
+ "147": {
+  "en": "The Cardinal Virtue of Prudence",
+  "ar": "فضيلة الحكمة الأساسية"
+ },
+ "148": {
+  "en": "Isla Del Sol",
+  "ar": "جزيرة الشمس"
+ },
+ "149": {
+  "en": "A Tower to Truth",
+  "ar": "برج نحو الحقيقة"
+ },
+ "150": {
+  "en": "The Lumen Sage",
+  "ar": "حكيم لومن"
+ },
+ "151": {
+  "en": "Requiem",
+  "ar": "قداس الموتى"
+ },
+ "152": {
+  "en": "Angel Slayer",
+  "ar": "قاتل الملائكة"
+ },
+ "153": {
+  "en": "The Witch Hunts",
+  "ar": "مطاردة الساحرات"
+ },
+ "173": {
+  "en": "Start",
+  "ar": "ابدأ"
+ },
+ "174": {
+  "en": "Chapter Menu",
+  "ar": "قائمة الفصول"
+ },
+ "175": {
+  "en": "Difficulty",
+  "ar": "الصعوبة"
+ },
+ "176": {
+  "en": "Continue",
+  "ar": "متابعة"
+ },
+ "177": {
+  "en": "Map",
+  "ar": "الخريطة"
+ }
+}

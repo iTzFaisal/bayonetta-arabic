@@ -1,0 +1,129 @@
+{
+ "357": {
+  "en": "Time",
+  "ar": "الوقت"
+ },
+ "358": {
+  "en": "Combo",
+  "ar": "كومبو"
+ },
+ "359": {
+  "en": "Damage",
+  "ar": "الضرر"
+ },
+ "360": {
+  "en": "Bonus",
+  "ar": "مكافأة"
+ },
+ "361": {
+  "en": "YOU GOT A",
+  "ar": "مبروك!"
+ },
+ "362": {
+  "en": "MEDAL!!",
+  "ar": "ميداليتك"
+ },
+ "363": {
+  "en": "No Damage",
+  "ar": "بلا ضرر"
+ },
+ "364": {
+  "en": "PURE PLATINUM",
+  "ar": "بلاتينية خالصة"
+ },
+ "365": {
+  "en": "PLATINUM",
+  "ar": "بلاتينية"
+ },
+ "366": {
+  "en": "GOLD",
+  "ar": "ذهبية"
+ },
+ "367": {
+  "en": "SILVER",
+  "ar": "فضية"
+ },
+ "368": {
+  "en": "BRONZE",
+  "ar": "برونزية"
+ },
+ "369": {
+  "en": "STONE",
+  "ar": "حجرية"
+ },
+ "439": {
+  "en": "FAILURE",
+  "ar": "فشل"
+ },
+ "441": {
+  "en": "Defeat all Enemies!",
+  "ar": "اهزم كل الأعداء!"
+ },
+ "442": {
+  "en": "Use Torture Attacks!",
+  "ar": "استخدم هجمات التعذيب!"
+ },
+ "443": {
+  "en": "Limited Kicks And Punches!",
+  "ar": "ركلات ولكمات محدودة!"
+ },
+ "444": {
+  "en": "Use Angel Arms!",
+  "ar": "استخدم أسلحة الملائكة!"
+ },
+ "445": {
+  "en": "Out-of-Body Battle!",
+  "ar": "معركة خارج الجسد!"
+ },
+ "446": {
+  "en": "Use Wicked Weaves!",
+  "ar": "استخدم نسيج الشر!"
+ },
+ "447": {
+  "en": "Use Witch Time!",
+  "ar": "استخدم زمن الساحرة!"
+ },
+ "448": {
+  "en": "Witch Time Disabled!",
+  "ar": "زمن الساحرة معطل!"
+ },
+ "449": {
+  "en": "Stay in the Air!",
+  "ar": "ابق في الهواء!"
+ },
+ "450": {
+  "en": "Defeat all the angels before time expires!",
+  "ar": "اهزم كل الملائكة|قبل انتهاء الوقت!",
+  "align": "c"
+ },
+ "451": {
+  "en": "Defeat all the angels before time expires while executing the required number of Torture Attacks!",
+  "ar": "اهزم كل الملائكة قبل انتهاء الوقت|مع تنفيذ العدد المطلوب|من هجمات التعذيب!",
+  "align": "c"
+ },
+ "452": {
+  "en": "Defeat all the angels before time expires using the limited number of punches and kicks allotted!",
+  "ar": "اهزم كل الملائكة قبل انتهاء الوقت|بالعدد المحدود المتاح لك|من اللكمات والركلات!",
+  "align": "c"
+ },
+ "453": {
+  "en": "Defeat all the angels before time expires using only Angel Arms!",
+  "ar": "اهزم كل الملائكة قبل انتهاء الوقت|باستخدام أسلحة الملائكة فقط!",
+  "align": "c"
+ },
+ "454": {
+  "en": "Defeat all the angels before time expires! You must be out-of-body to defeat the enemies!",
+  "ar": "اهزم كل الملائكة قبل انتهاء الوقت!|يجب أن تكون خارج الجسد|لتهزم الأعداء!",
+  "align": "c"
+ },
+ "455": {
+  "en": "Defeat all the angels before time expires! Enemies can be defeated using Wicked Weave Attacks!",
+  "ar": "اهزم كل الملائكة قبل انتهاء الوقت!|يمكن هزيمة الأعداء|بهجمات نسيج الشر!",
+  "align": "c"
+ },
+ "456": {
+  "en": "Defeat all the angels before time expires! Enemies can be defeated during Witch Time!",
+  "ar": "اهزم كل الملائكة قبل انتهاء الوقت!|يمكن هزيمة الأعداء|أثناء زمن الساحرة!",
+  "align": "c"
+ }
+}

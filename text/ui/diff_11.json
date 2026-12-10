@@ -1,0 +1,231 @@
+{
+ "2113": {
+  "en": "Tome of Umbran Arts",
+  "ar": "كتاب|فنون أومبرا",
+  "align": "c"
+ },
+ "2114": {
+  "en": "Rarities",
+  "ar": "النوادر"
+ },
+ "2115": {
+  "en": "Angelic Hymns",
+  "ar": "التراتيل الملائكية"
+ },
+ "2116": {
+  "en": "Umbran Tears Of Blood",
+  "ar": "دموع دم أومبرا"
+ },
+ "2117": {
+  "en": "Special Techniques",
+  "ar": "التقنيات الخاصة"
+ },
+ "2118": {
+  "en": "Techniques",
+  "ar": "التقنيات"
+ },
+ "2119": {
+  "en": "A Primer In The Magical Arts",
+  "ar": "مبادئ الفنون السحرية"
+ },
+ "2120": {
+  "en": "Fortitudo, Bringer Of Flame",
+  "ar": "فورتيتودو، جالب اللهب"
+ },
+ "2121": {
+  "en": "Temperantia, Manipulator Of Wind",
+  "ar": "تمبرانتيا، المتلاعب بالرياح"
+ },
+ "2122": {
+  "en": "Iustitia, Giver Of Life",
+  "ar": "يوستيتيا، واهب الحياة"
+ },
+ "2123": {
+  "en": "Sapientia, Controller Of The Seas",
+  "ar": "سابينتيا، المتحكم بالبحار"
+ },
+ "2124": {
+  "en": "Master Of The Heavens",
+  "ar": "سيد السماوات"
+ },
+ "2125": {
+  "en": "Taste Of The Witching Hour",
+  "ar": "مذاق ساعة الساحرات"
+ },
+ "2126": {
+  "en": "Chapters 1-4 (Normal)",
+  "ar": "الفصول 1-4 (عادي)"
+ },
+ "2127": {
+  "en": "Chapters 5-7 (Normal)",
+  "ar": "الفصول 5-7 (عادي)"
+ },
+ "2128": {
+  "en": "Chapters 8-11 (Normal)",
+  "ar": "الفصول 8-11 (عادي)"
+ },
+ "2129": {
+  "en": "Chapters 12-13 (Normal)",
+  "ar": "الفصلان 12-13 (عادي)"
+ },
+ "2130": {
+  "en": "Chapters 14-Epilogue (Normal)",
+  "ar": "الفصل 14 - الخاتمة (عادي)"
+ },
+ "2131": {
+  "en": "Umbra Witch",
+  "ar": "ساحرة أومبرا"
+ },
+ "2132": {
+  "en": "New Testament: Ch. 1-4 (Hard)",
+  "ar": "العهد الجديد: فصول 1-4 (صعب)"
+ },
+ "2133": {
+  "en": "New Testament: Ch. 5-7 (Hard)",
+  "ar": "العهد الجديد: فصول 5-7 (صعب)"
+ },
+ "2134": {
+  "en": "New Testament: Ch. 8-11 (Hard)",
+  "ar": "العهد الجديد: فصول 8-11 (صعب)"
+ },
+ "2135": {
+  "en": "New Testament: Ch. 12-13 (Hard)",
+  "ar": "العهد الجديد: فصلا 12-13 (صعب)"
+ },
+ "2136": {
+  "en": "New Testament: Close The Book",
+  "ar": "العهد الجديد: إغلاق الكتاب"
+ },
+ "2137": {
+  "en": "Umbra Elder",
+  "ar": "شيخة أومبرا"
+ },
+ "2138": {
+  "en": "Legendary Dark Witch",
+  "ar": "ساحرة الظلام الأسطورية"
+ },
+ "2139": {
+  "en": "I'm A Bit... I Mean Witch.",
+  "ar": "أنا ساف... أقصد ساحرة."
+ },
+ "2140": {
+  "en": "Feels Good, Doesn't It?",
+  "ar": "شعور رائع، أليس كذلك؟"
+ },
+ "2141": {
+  "en": "You Want To Touch Me?",
+  "ar": "أتريد أن تلمسني؟"
+ },
+ "2142": {
+  "en": "Nice Try",
+  "ar": "محاولة جيدة"
+ },
+ "2143": {
+  "en": "PLATINUM!",
+  "ar": "بلاتينية!"
+ },
+ "2144": {
+  "en": "Double, Double, Toil And Trouble",
+  "ar": "تضاعف يا كد ويا عناء"
+ },
+ "2145": {
+  "en": "Tread Not So Softly",
+  "ar": "لا تترفقي في خطاك"
+ },
+ "2146": {
+  "en": "Nice And Relaxed",
+  "ar": "بكل هدوء واسترخاء"
+ },
+ "2147": {
+  "en": "Touch And It Will Hurt",
+  "ar": "المسني وستتألم"
+ },
+ "2148": {
+  "en": "Touch And It Will REALLY Hurt",
+  "ar": "المسني وستتألم حقًا!"
+ },
+ "2149": {
+  "en": "Come Here, Little Boy",
+  "ar": "تعال إلى هنا يا صغيري"
+ },
+ "2150": {
+  "en": "Wicked Weaver",
+  "ar": "ناسجة الشر"
+ },
+ "2151": {
+  "en": "Wicked Weave Master",
+  "ar": "سيدة نسيج الشر"
+ },
+ "2152": {
+  "en": "The Deepest Cut",
+  "ar": "الجرح الأعمق"
+ },
+ "2153": {
+  "en": "Higher And Higher",
+  "ar": "أعلى فأعلى"
+ },
+ "2154": {
+  "en": "The Ice Witch",
+  "ar": "ساحرة الجليد"
+ },
+ "2155": {
+  "en": "Seeker Of Magic",
+  "ar": "طالبة السحر"
+ },
+ "2156": {
+  "en": "Commander Of Magic",
+  "ar": "سيدة السحر"
+ },
+ "2157": {
+  "en": "Record Collector",
+  "ar": "جامع الأسطوانات"
+ },
+ "2158": {
+  "en": "Record Fanatic",
+  "ar": "مهووس الأسطوانات"
+ },
+ "2159": {
+  "en": "Treasure Collector",
+  "ar": "جامع الكنوز"
+ },
+ "2160": {
+  "en": "Treasure Fanatic",
+  "ar": "مهووس الكنوز"
+ },
+ "2161": {
+  "en": "The Path To The Heavens",
+  "ar": "الطريق إلى السماوات"
+ },
+ "2162": {
+  "en": "Angel May Cry",
+  "ar": "الملاك قد يبكي"
+ },
+ "2163": {
+  "en": "Angel Slayer",
+  "ar": "قاتل الملائكة"
+ },
+ "2164": {
+  "en": "Truth In Its Purest Form",
+  "ar": "الحقيقة في أنقى صورها"
+ },
+ "2165": {
+  "en": "Naughty Tentacles",
+  "ar": "مجسات مشاكسة"
+ },
+ "2166": {
+  "en": "A Mother's Love",
+  "ar": "حب الأم"
+ },
+ "2167": {
+  "en": "Fire The Afterburners",
+  "ar": "أشعلي المحركات النفاثة"
+ },
+ "2168": {
+  "en": "Just In The Nick Of Time",
+  "ar": "في اللحظة الأخيرة"
+ },
+ "2169": {
+  "en": "Secret Bewitchment",
+  "ar": "سحر خفي"
+ }
+}

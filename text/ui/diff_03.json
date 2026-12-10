@@ -1,0 +1,256 @@
+{
+ "457": {
+  "en": "Defeat all the angels before time expires! However, Witch Time has been disabled!",
+  "ar": "اهزم كل الملائكة قبل انتهاء الوقت!|لكن زمن الساحرة|معطل!",
+  "align": "c"
+ },
+ "458": {
+  "en": "Stay in the air for a set period of time!",
+  "ar": "ابق في الهواء|لمدة محددة من الوقت!",
+  "align": "c"
+ },
+ "459": {
+  "en": "Punch",
+  "ar": "لكمة"
+ },
+ "460": {
+  "en": "Kick",
+  "ar": "ركلة"
+ },
+ "461": {
+  "en": "Torture Attack",
+  "ar": "هجوم التعذيب"
+ },
+ "462": {
+  "en": "FAIL",
+  "ar": "فشل"
+ },
+ "496": {
+  "en": "Cancel",
+  "ar": "إلغاء"
+ },
+ "497": {
+  "en": "Shoot",
+  "ar": "إطلاق"
+ },
+ "498": {
+  "en": "Points",
+  "ar": "النقاط"
+ },
+ "499": {
+  "en": "Inventory",
+  "ar": "المخزون"
+ },
+ "500": {
+  "en": "Buy",
+  "ar": "شراء"
+ },
+ "505": {
+  "en": "Exchange",
+  "ar": "استبدال"
+ },
+ "506": {
+  "en": "Double Kill",
+  "ar": "قتل مزدوج"
+ },
+ "507": {
+  "en": "Head Shot",
+  "ar": "إصابة الرأس"
+ },
+ "509": {
+  "en": "Baked Gecko",
+  "ar": "أبو بريص مخبوز"
+ },
+ "510": {
+  "en": "Mandragora Root",
+  "ar": "جذر اليبروح"
+ },
+ "511": {
+  "en": "Unicorn Horn",
+  "ar": "قرن وحيد القرن"
+ },
+ "512": {
+  "en": "Green Laurel",
+  "ar": "إكليل أخضر"
+ },
+ "513": {
+  "en": "Bloody Rose Lollipop",
+  "ar": "مصاصة وردة دامية"
+ },
+ "514": {
+  "en": "Mega Bloody Rose Lollipop",
+  "ar": "مصاصة وردة دامية كبيرة"
+ },
+ "515": {
+  "en": "Green Herb Lollipop",
+  "ar": "مصاصة عشبة خضراء"
+ },
+ "516": {
+  "en": "Mega Green Herb Lollipop",
+  "ar": "مصاصة عشبة خضراء كبيرة"
+ },
+ "517": {
+  "en": "Yellow Moon Lollipop",
+  "ar": "مصاصة قمر أصفر"
+ },
+ "518": {
+  "en": "Mega Yellow Moon Lollipop",
+  "ar": "مصاصة قمر أصفر كبيرة"
+ },
+ "519": {
+  "en": "Purple Butterfly",
+  "ar": "فراشة أرجوانية"
+ },
+ "520": {
+  "en": "Purple Magic Lollipop",
+  "ar": "مصاصة سحر أرجواني"
+ },
+ "521": {
+  "en": "Mega Purple Magic Lollipop",
+  "ar": "مصاصة سحر أرجواني كبيرة"
+ },
+ "522": {
+  "en": "Magic Flute",
+  "ar": "الناي السحري"
+ },
+ "523": {
+  "en": "Witch Heart",
+  "ar": "قلب الساحرة"
+ },
+ "524": {
+  "en": "Broken Witch Heart",
+  "ar": "قلب ساحرة مكسور"
+ },
+ "525": {
+  "en": "Moon Pearl",
+  "ar": "لؤلؤة القمر"
+ },
+ "526": {
+  "en": "Broken Moon Pearl",
+  "ar": "لؤلؤة قمر مكسورة"
+ },
+ "527": {
+  "en": "Arcade Bullet",
+  "ar": "رصاصة أركيد"
+ },
+ "528": {
+  "en": "Red Hot Shot",
+  "ar": "الطلقة الحمراء"
+ },
+ "529": {
+  "en": "Blue Witch Heart",
+  "ar": "قلب ساحرة أزرق"
+ },
+ "530": {
+  "en": "Gold Moon Pearl",
+  "ar": "لؤلؤة قمر ذهبية"
+ },
+ "553": {
+  "en": "BEAUTIFUL",
+  "ar": "جميل"
+ },
+ "554": {
+  "en": "Max",
+  "ar": "الأقصى"
+ },
+ "555": {
+  "en": "YES",
+  "ar": "نعم"
+ },
+ "556": {
+  "en": "NO",
+  "ar": "لا"
+ },
+ "558": {
+  "en": "No Leaderboard Data Available",
+  "ar": "لا تتوفر بيانات للوحة الصدارة"
+ },
+ "559": {
+  "en": "PRACTICE MODE",
+  "ar": "وضع التدريب"
+ },
+ "560": {
+  "en": "PUSH",
+  "ar": "ادفع"
+ },
+ "561": {
+  "en": "Torture Attack",
+  "ar": "هجوم التعذيب"
+ },
+ "562": {
+  "en": "Set",
+  "ar": "ضبط"
+ },
+ "563": {
+  "en": "Saving",
+  "ar": "جارٍ الحفظ"
+ },
+ "564": {
+  "en": "FAIL",
+  "ar": "فشل"
+ },
+ "567": {
+  "en": "Difficulty",
+  "ar": "الصعوبة"
+ },
+ "568": {
+  "en": "NO BONUS",
+  "ar": "بلا مكافأة"
+ },
+ "570": {
+  "en": "Press",
+  "ar": "اضغط"
+ },
+ "571": {
+  "en": "Hold",
+  "ar": "مطولًا"
+ },
+ "573": {
+  "en": "Combo Points",
+  "ar": "نقاط الكومبو"
+ },
+ "574": {
+  "en": "Using Red Hot Shot",
+  "ar": "استخدام الطلقة الحمراء"
+ },
+ "575": {
+  "en": "Witch Time",
+  "ar": "زمن الساحرة"
+ },
+ "576": {
+  "en": "New",
+  "ar": "جديد"
+ },
+ "577": {
+  "en": "COMBO",
+  "ar": "كومبو"
+ },
+ "578": {
+  "en": "USES",
+  "ar": "استخدام"
+ },
+ "579": {
+  "en": "USES",
+  "ar": "استخدام"
+ },
+ "580": {
+  "en": "NAME",
+  "ar": "الاسم"
+ },
+ "584": {
+  "en": "GAME START",
+  "ar": "بدء اللعبة"
+ },
+ "585": {
+  "en": "ON",
+  "ar": "مفعل"
+ },
+ "586": {
+  "en": "OFF",
+  "ar": "معطل"
+ },
+ "601": {
+  "en": "VERSE",
+  "ar": "مقطع"
+ }
+}

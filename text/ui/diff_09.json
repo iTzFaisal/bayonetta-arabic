@@ -1,0 +1,212 @@
+{
+ "1821": {
+  "en": "Platinum Ticket",
+  "ar": "التذكرة البلاتينية"
+ },
+ "1822": {
+  "en": "Super Mirror",
+  "ar": "المرآة الخارقة"
+ },
+ "1823": {
+  "en": "Umbran Elegance #01",
+  "ar": "أناقة أومبرا 1"
+ },
+ "1824": {
+  "en": "Umbran Elegance #02",
+  "ar": "أناقة أومبرا 2"
+ },
+ "1825": {
+  "en": "Umbran Elegance #03",
+  "ar": "أناقة أومبرا 3"
+ },
+ "1826": {
+  "en": "Umbran Elegance #04",
+  "ar": "أناقة أومبرا 4"
+ },
+ "1827": {
+  "en": "Umbran Elegance #05",
+  "ar": "أناقة أومبرا 5"
+ },
+ "1828": {
+  "en": "Umbran Elegance #06",
+  "ar": "أناقة أومبرا 6"
+ },
+ "1829": {
+  "en": "Couture Bullet (P.E. Uniform)",
+  "ar": "رصاصة أزياء (زي رياضي)"
+ },
+ "1830": {
+  "en": "Couture Bullet (d'Arc)",
+  "ar": "رصاصة أزياء (دارك)"
+ },
+ "1831": {
+  "en": "Couture Bullet (Various)",
+  "ar": "رصاصة أزياء (متنوع)"
+ },
+ "1832": {
+  "en": "Couture Bullet (Old)",
+  "ar": "رصاصة أزياء (قديم)"
+ },
+ "1833": {
+  "en": "Couture Bullet (Umbra)",
+  "ar": "رصاصة أزياء (أومبرا)"
+ },
+ "1834": {
+  "en": "Couture Bullet (Nun)",
+  "ar": "رصاصة أزياء (راهبة)"
+ },
+ "1835": {
+  "en": "Couture Bullet (Queen)",
+  "ar": "رصاصة أزياء (ملكة)"
+ },
+ "1836": {
+  "en": "Couture Bullet (Formal)",
+  "ar": "رصاصة أزياء (رسمي)"
+ },
+ "1842": {
+  "en": "ANGEL SLAYER / LOST CHAPTER",
+  "mixed": [
+   {
+    "box": [
+     4,
+     3,
+     305,
+     180
+    ],
+    "ar": "قاتل|الملائكة",
+    "align": "c"
+   },
+   {
+    "box": [
+     15,
+     180,
+     286,
+     215
+    ],
+    "ar": "الفصل المفقود",
+    "align": "c"
+   }
+  ]
+ },
+ "1843": {
+  "en": "LOST CHAPTER",
+  "ar": "الفصل المفقود"
+ },
+ "1847": {
+  "en": "King Of Little Devils",
+  "ar": "ملك الشياطين الصغار"
+ },
+ "1852": {
+  "en": "Umbra Witch",
+  "ar": "ساحرة أومبرا"
+ },
+ "1874": {
+  "en": "Change storage device",
+  "ar": "تغيير جهاز التخزين"
+ },
+ "1875": {
+  "en": "Delete game data",
+  "ar": "حذف بيانات الحفظ"
+ },
+ "1876": {
+  "en": "Corrupt Data",
+  "ar": "بيانات تالفة"
+ },
+ "1877": {
+  "en": "LOAD GAME",
+  "ar": "تحميل اللعبة"
+ },
+ "1878": {
+  "en": "CHAPTER SELECT",
+  "ar": "اختيار الفصل"
+ },
+ "1879": {
+  "en": "Saving",
+  "ar": "جارٍ الحفظ"
+ },
+ "1880": {
+  "en": "SAVE DATA",
+  "ar": "حفظ البيانات"
+ },
+ "1881": {
+  "en": "No storage device selected.",
+  "ar": "لم يتم اختيار|جهاز تخزين.",
+  "align": "c"
+ },
+ "1882": {
+  "en": "CHARACTER SELECT",
+  "ar": "اختيار الشخصية"
+ },
+ "1883": {
+  "en": "PLAY HISTORY",
+  "ar": "سجل اللعب"
+ },
+ "1884": {
+  "en": "The Vestibule",
+  "ar": "الردهة"
+ },
+ "1885": {
+  "en": "The Angel's Metropolis",
+  "ar": "حاضرة الملائكة"
+ },
+ "1886": {
+  "en": "The Burning Ground",
+  "ar": "الأرض المحترقة"
+ },
+ "1887": {
+  "en": "Route 666",
+  "ar": "الطريق 666"
+ },
+ "1888": {
+  "en": "Isla Del Sol",
+  "ar": "جزيرة الشمس"
+ },
+ "1889": {
+  "en": "The Lumen Sage",
+  "ar": "حكيم لومن"
+ },
+ "1890": {
+  "en": "Requiem",
+  "ar": "قداس الموتى"
+ },
+ "1891": {
+  "en": "Angel Slayer",
+  "ar": "قاتل الملائكة"
+ },
+ "1892": {
+  "en": "PROLOGUE",
+  "ar": "المقدمة"
+ },
+ "1893": {
+  "en": "CHAPTER III",
+  "ar": "الفصل 3"
+ },
+ "1894": {
+  "en": "CHAPTER V",
+  "ar": "الفصل 5"
+ },
+ "1895": {
+  "en": "CHAPTER VI",
+  "ar": "الفصل 6"
+ },
+ "1896": {
+  "en": "CHAPTER VII",
+  "ar": "الفصل 7"
+ },
+ "1897": {
+  "en": "CHAPTER VIII",
+  "ar": "الفصل 8"
+ },
+ "1898": {
+  "en": "CHAPTER IX",
+  "ar": "الفصل 9"
+ },
+ "1899": {
+  "en": "CHAPTER XI",
+  "ar": "الفصل 11"
+ },
+ "1900": {
+  "en": "CHAPTER XII",
+  "ar": "الفصل 12"
+ }
+}
