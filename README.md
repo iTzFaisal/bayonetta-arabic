@@ -12,8 +12,10 @@ Title ID `010076F0049A2000`, built for and tested with **v1.1** (update v65536).
 
 **طريقة التثبيت على محاكي Eden:**
 
-1. انسخ المجلد `iTzFaisal-Arabic` إلى `%APPDATA%\eden\load\010076F0049A2000\`
-2. شغّل اللعبة ولغة النظام هي **الإنجليزية**. إن كنت قد غيّرت لغة اللعبة إلى الإسبانية من أجل الإصدار السابق، فأعدها إلى الإنجليزية.
+1. حمّل الملف `iTzFaisal-Arabic.zip` من صفحة الإصدارات وفك ضغطه.
+2. في Eden، انقر بالزر الأيمن على اللعبة واختر **Open Mod Data Location**.
+3. الصق المجلد `iTzFaisal-Arabic` في المجلد الذي يُفتح.
+4. شغّل اللعبة ولغة النظام هي **الإنجليزية** (الإعداد الافتراضي).
 
 لإزالة التعريب، احذف المجلد. لا يعدل التعريب أي ملف من ملفات اللعبة.
 
@@ -23,12 +25,14 @@ Title ID `010076F0049A2000`, built for and tested with **v1.1** (update v65536).
 
 Get the `iTzFaisal-Arabic` folder from a release, or [build it](#build) (it ends up in `dist/`).
 
-- **Eden and other yuzu-based emulators:** copy `iTzFaisal-Arabic` into the game's mod folder, `%APPDATA%\eden\load\010076F0049A2000\` for Eden.
+- **Eden and other yuzu-based emulators:**
+  1. Right-click Bayonetta in the game list and choose **Open Mod Data Location**.
+  2. Paste the `iTzFaisal-Arabic` folder into the folder that opens (`%APPDATA%\eden\load\010076F0049A2000\` in Eden).
 - **Console (Atmosphere), untested:** copy `iTzFaisal-Arabic/romfs` to `sdmc:/atmosphere/contents/010076F0049A2000/romfs`.
 
 Play with the system language set to **English** (the default in Eden). The voices are not changed.
 
-**Updating from the first release, which replaced Spanish:** delete the old `iTzFaisal-Arabic` folder before copying the new one, and set the game's language back to English (in Eden: right-click the game > Properties > System > Language).
+To update, delete the old `iTzFaisal-Arabic` folder before pasting the new one.
 
 To uninstall, delete the folder. No game file is modified.
 
