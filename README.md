@@ -8,11 +8,13 @@ Title ID `010076F0049A2000`, built for and tested with **v1.1** (update v65536).
 
 ## بالعربية
 
+**⬇️ [حمّل التعريب من صفحة الإصدارات](https://github.com/iTzFaisal/bayonetta-arabic/releases/latest)**
+
 تعريب غير رسمي للعبة Bayonetta على نينتندو سويتش، يحل محل اللغة الإنجليزية ويشمل الترجمة النصية والقوائم والواجهة والشروحات والأوصاف.
 
 **طريقة التثبيت على محاكي Eden:**
 
-1. حمّل الملف `iTzFaisal-Arabic.zip` من صفحة الإصدارات وفك ضغطه.
+1. حمّل الملف `iTzFaisal-Arabic.zip` من [صفحة الإصدارات](https://github.com/iTzFaisal/bayonetta-arabic/releases/latest) وفك ضغطه.
 2. في Eden، انقر بالزر الأيمن على اللعبة واختر **Open Mod Data Location**.
 3. الصق المجلد `iTzFaisal-Arabic` في المجلد الذي يُفتح.
 4. شغّل اللعبة ولغة النظام هي **الإنجليزية** (الإعداد الافتراضي).
@@ -23,14 +25,16 @@ Title ID `010076F0049A2000`, built for and tested with **v1.1** (update v65536).
 
 ## Install
 
-Get the `iTzFaisal-Arabic` folder from a release, or [build it](#build) (it ends up in `dist/`).
+**Eden and other yuzu-based emulators:**
 
-- **Eden and other yuzu-based emulators:**
-  1. Right-click Bayonetta in the game list and choose **Open Mod Data Location**.
-  2. Paste the `iTzFaisal-Arabic` folder into the folder that opens (`%APPDATA%\eden\load\010076F0049A2000\` in Eden).
-- **Console (Atmosphere), untested:** copy `iTzFaisal-Arabic/romfs` to `sdmc:/atmosphere/contents/010076F0049A2000/romfs`.
+1. Download `iTzFaisal-Arabic.zip` from the [releases page](https://github.com/iTzFaisal/bayonetta-arabic/releases/latest) and extract it.
+2. Right-click Bayonetta in the game list and choose **Open Mod Data Location**.
+3. Paste the `iTzFaisal-Arabic` folder into the folder that opens (`%APPDATA%\eden\load\010076F0049A2000\` in Eden).
+4. Play with the system language set to **English** (the default). The voices are not changed.
 
-Play with the system language set to **English** (the default in Eden). The voices are not changed.
+**Console (Atmosphere), untested:** copy `iTzFaisal-Arabic/romfs` to `sdmc:/atmosphere/contents/010076F0049A2000/romfs` and set the system language to English.
+
+You can also [build the folder yourself](#build) (it ends up in `dist/`).
 
 To update, delete the old `iTzFaisal-Arabic` folder before pasting the new one.
 
