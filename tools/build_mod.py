@@ -1,4 +1,4 @@
-"""Build the LayeredFS mod: dist/iTzFaisal-Arabic/romfs/{mess,id}/sp/*
+"""Build the LayeredFS mod: dist/iTzFaisal-Arabic/romfs/{mess,id}/us/*
 usage: build_mod.py [mes] [ui] [pack] [release]   (default: mes ui pack; release zips the packed mod)"""
 import glob
 import os
@@ -24,8 +24,8 @@ def one_mes(p):
         _tr = load_translation()
     n = os.path.basename(p)
     d, info, miss, _ = build_file(p, _tr, alignment(n[:-4]))
-    os.makedirs(f"{OUT}/mess/sp", exist_ok=True)
-    open(f"{OUT}/mess/sp/{n}", "wb").write(d)
+    os.makedirs(f"{OUT}/mess/us", exist_ok=True)
+    open(f"{OUT}/mess/us/{n}", "wb").write(d)
     return n, len(d), info, miss
 
 
@@ -45,7 +45,7 @@ def mes():
 def ui():
     import ui_build
 
-    ui_build.build_all(f"{OUT}/id/sp")
+    ui_build.build_all(f"{OUT}/id/us")
 
 
 def pack():

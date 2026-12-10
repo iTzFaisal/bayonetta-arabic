@@ -10,7 +10,7 @@ from bntx import find_all
 ims = []
 for a in sys.argv[2:]:
     b, _, t = a.partition(":")
-    d = open(f"work/out/id/sp/{b}", "rb").read()
+    d = open(f"work/out/id/us/{b}", "rb").read()
     for i, x in enumerate(find_all(d)):
         if t and int(t) != i:
             continue

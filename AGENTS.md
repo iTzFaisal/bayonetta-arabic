@@ -1,6 +1,6 @@
 # Bayonetta (Switch) Arabic mod
 
-Replaces Spanish with Arabic using loose RomFS files. `README.md` covers installing and the file formats. Follow `text/GUIDE.md` (glossary, voice, tags) for any text and `text/UI_GUIDE.md` for sprite JSON.
+Replaces English with Arabic using loose RomFS files in `mess/us` and `id/us`. `README.md` covers installing and the file formats. Follow `text/GUIDE.md` (glossary, voice, tags) for any text and `text/UI_GUIDE.md` for sprite JSON.
 
 ## Running the tools
 - Run from the repo root: scripts use relative `tools/`, `text/` and `work/` paths.
@@ -23,7 +23,7 @@ python tools/verify_ui.py                     # after every ui build; overlaps/a
 - `pack` deletes `dist/` and copies all of `work/out`, so both `mes` and `ui` output must already be there.
 - `work/` is git-ignored and holds the extracted game data and sprite catalog. Do not clean it; regenerating needs a RomFS dump (README, Build).
 - `text/en.json` and `text/chunk_*.json` are the game's own script: generated and git-ignored. This repo is meant to be public, so never commit them or any other game content.
-- Text is built from the **US** `.mes` files (structure and timing), UI from the **Spanish** `.idd` files.
+- Text is built from the **US** `.mes` files (structure and timing), UI from the **Spanish** `.idd` files, or the US one where there is no Spanish version (`source()` in `catalog_ui.py`). Both are written to the `us` folders. The game looks for a UI file in the current language, then `us`, then `jp`.
 
 ## Easy to break
 - Translations are keyed by position: `text/en.json` ids (`extract_text.py`) and sprite numbers (`catalog_ui.py`). Changing extraction order, filtering or deduplication silently attaches translations to the wrong lines or sprites.

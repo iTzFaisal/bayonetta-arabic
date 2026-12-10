@@ -2,6 +2,7 @@
 
 The game's menu text is baked into sprites. `work/sheets/{diff,nous,same}_NN.png` show unique sprites, each with a small YELLOW NUMBER above its top-left corner.
 In `diff` sheets the Spanish sprite is on top and the US English version right below it (same number). `nous`/`same` sheets show one image only.
+Bundles without a Spanish version are numbered last (2777 and up) and use the US sprite.
 Individual crops at native resolution: `work/crops/<NNNN>.png` (4-digit, RGBA) and `<NNNN>_en.png` (US version, if any).
 
 Output: `text/ui/<sheet>.json` (e.g. `text/ui/diff_00.json`), ONE file per sheet, UTF-8 JSON object keyed by sprite number (string):
@@ -15,7 +16,7 @@ Rules
   fictional Enochian script, company/product logos (BAYONETTA, SEGA, CRIWARE, Dolby, ESRB, Nintendo, "Cutie J"), credits (people's names), leftover Japanese text.
 - For abbreviations in chapter lists: P = م (Prologue), E/EP = خ (Epilogue), LC/CP = ف.م (Lost Chapter), RT/MT = ر.ذ (Remembrance of Time), ALL/TC = الكل.
 - CHAPTER + roman numeral: "الفصل 5" with Western digits. LOST CHAPTER = الفصل المفقود. "The Remembrance of Time" = ذكرى الزمن.
-- "ESPAÑOL"/"Spanish" as a language name -> "العربية" (this mod replaces Spanish). Other language names stay as they are (omit).
+- Language names stay as they are (omit), including "English": the options screen uses the same sprite for the voice language.
 - Fit: the Arabic must fit the Spanish sprite's box at the same letter height. Keep it concise; aim for no more characters than the longer of es/en.
   Multi-line sprites: use `|` for line breaks, not more lines than the Spanish one.
 - Multi-line alignment: add "align": "l" | "c" | "r" as laid out in the Spanish sprite (an Arabic paragraph that is flush-left in Spanish -> "r").

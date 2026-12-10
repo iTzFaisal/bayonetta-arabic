@@ -9,7 +9,7 @@ import numpy as np
 
 sys.path.insert(0, "tools")
 from bntx import find_all
-from catalog_ui import path
+from catalog_ui import source
 from idd import sprites
 from ui_build import load_ui
 
@@ -20,9 +20,9 @@ for u in json.load(open("work/ui_catalog.json")):
         for b, g, s, k, *_ in u["uses"]:
             tr.add((b, g, s))
 ov = changed = cut = n = 0
-for f in sorted(glob.glob("work/out/id/sp/*.idd")):
+for f in sorted(glob.glob("work/out/id/us/*.idd")):
     b = os.path.basename(f)
-    d, o = open(f, "rb").read(), open(path("sp", b), "rb").read()
+    d, o = open(f, "rb").read(), open(source(b), "rb").read()
     assert len(d) == len(o), b
     T, O = find_all(d), find_all(o)
     I, J = [t.decode(d) for t in T], [t.decode(o) for t in O]

@@ -1,6 +1,6 @@
 # iTzFaisal-Arabic: Bayonetta (Switch) in Arabic
 
-An unofficial fan localization that replaces **Español** with **العربية**: subtitles, menus, HUD, tutorials, item, weapon and combo descriptions, and lore books.
+An unofficial fan localization that replaces **English** with **العربية**: subtitles, menus, HUD, tutorials, item, weapon and combo descriptions, and lore books.
 
 Title ID `010076F0049A2000`, built for and tested with **v1.1** (update v65536). You need your own copy of the game.
 
@@ -8,12 +8,12 @@ Title ID `010076F0049A2000`, built for and tested with **v1.1** (update v65536).
 
 ## بالعربية
 
-تعريب غير رسمي للعبة Bayonetta على نينتندو سويتش، يحل محل اللغة الإسبانية ويشمل الترجمة النصية والقوائم والواجهة والشروحات والأوصاف.
+تعريب غير رسمي للعبة Bayonetta على نينتندو سويتش، يحل محل اللغة الإنجليزية ويشمل الترجمة النصية والقوائم والواجهة والشروحات والأوصاف.
 
 **طريقة التثبيت على محاكي Eden:**
 
 1. انسخ المجلد `iTzFaisal-Arabic` إلى `%APPDATA%\eden\load\010076F0049A2000\`
-2. انقر بالزر الأيمن على اللعبة، ثم Properties > System > Language، واختر **Spanish**.
+2. شغّل اللعبة ولغة النظام هي **الإنجليزية**. إن كنت قد غيّرت لغة اللعبة إلى الإسبانية من أجل الإصدار السابق، فأعدها إلى الإنجليزية.
 
 لإزالة التعريب، احذف المجلد. لا يعدل التعريب أي ملف من ملفات اللعبة.
 
@@ -23,17 +23,21 @@ Title ID `010076F0049A2000`, built for and tested with **v1.1** (update v65536).
 
 Get the `iTzFaisal-Arabic` folder from a release, or [build it](#build) (it ends up in `dist/`).
 
-- **Eden and other yuzu-based emulators:** copy `iTzFaisal-Arabic` into the game's mod folder, `%APPDATA%\eden\load\010076F0049A2000\` for Eden. Then right-click the game > Properties > System > Language > **Spanish**.
-- **Console (Atmosphere), untested:** copy `iTzFaisal-Arabic/romfs` to `sdmc:/atmosphere/contents/010076F0049A2000/romfs` and set the system language to Spanish.
+- **Eden and other yuzu-based emulators:** copy `iTzFaisal-Arabic` into the game's mod folder, `%APPDATA%\eden\load\010076F0049A2000\` for Eden.
+- **Console (Atmosphere), untested:** copy `iTzFaisal-Arabic/romfs` to `sdmc:/atmosphere/contents/010076F0049A2000/romfs`.
+
+Play with the system language set to **English** (the default in Eden). The voices are not changed.
+
+**Updating from the first release, which replaced Spanish:** delete the old `iTzFaisal-Arabic` folder before copying the new one, and set the game's language back to English (in Eden: right-click the game > Properties > System > Language).
 
 To uninstall, delete the folder. No game file is modified.
 
 ## Status
 
-- All text and about 1,500 menu images are translated.
+- All text and about 1,600 menu images are translated.
 - Checked in-game: title menu, options, save and chapter screens, pause menu, opening and prologue cutscenes, first combat tutorials.
-- **Not yet checked in-game:** later chapters, shop, lore books, results screens. Some lines were translated without seeing the scene, so an occasional "you" may have the wrong gender.
-- Left in English: the BAYONETTA logo, staff credits and a few stylised titles. Screens are not mirrored.
+- **Not yet checked in-game:** later chapters, enemy introduction cards, shop, lore books, results screens. Some lines were translated without seeing the scene, so an occasional "you" may have the wrong gender.
+- Left in English: the BAYONETTA logo, staff credits and a few stylised titles. Screens are not mirrored. In the options, `English` under subtitle language also gives Arabic; the label is shared with the voice language.
 
 Found a mistake? Open an issue with a screenshot.
 
@@ -74,9 +78,9 @@ Requires [uv](https://docs.astral.sh/uv/). Developed on Windows; commands below 
 
 ## How it works
 
-- The game looks for loose files in RomFS before its CPK archives, so the mod is only loose files in `mess/sp` and `id/sp`.
+- The game looks for loose files in RomFS before its CPK archives, so the mod is only loose files in `mess/us` and `id/us`, the folders used for English. A menu file missing from the current language's folder is looked up in `us`, then `jp`.
 - **Text (`.mes`)**: 16-bit glyph codes plus an embedded font per file. Lines are shaped with HarfBuzz, rasterised, and cut at glyph boundaries into unique slices, stored in visual order. Glyph `kind` 3 selects zero letter spacing, so letters join.
-- **UI (`.idd`)**: text is baked into sprites. Each one is redrawn in the measured style of the original (size, gradient, outline, glow), and the layout elements using it are rescaled by the same ratio so nothing is stretched.
+- **UI (`.idd`)**: text is baked into sprites. The bundles are made from the Spanish versions, or the US ones where no Spanish version exists. Each sprite is redrawn in the measured style of the original (size, gradient, outline, glow), and the layout elements using it are rescaled by the same ratio so nothing is stretched.
 
 ## License
 

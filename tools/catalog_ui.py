@@ -20,6 +20,19 @@ def path(lang, b):
     return p if os.path.exists(p) else f"work/x/id/{lang}/{b}"
 
 
+def bundles():
+    """every localized bundle; those without a Spanish version come last so that sprite numbers stay stable"""
+    ls = lambda l: {os.path.basename(f) for r in ("x", "x14") for f in glob.glob(f"work/{r}/id/{l}/*.idd")}
+    sp, us = ls("sp"), ls("us")
+    return sorted(sp) + sorted(us - sp)
+
+
+def source(b):
+    """the bundle the Arabic one is built from: Spanish, or US if there is no Spanish version"""
+    p = path("sp", b)
+    return p if os.path.exists(p) else path("us", b)
+
+
 def load(lang, b):
     p = path(lang, b)
     if not os.path.exists(p):
@@ -47,9 +60,10 @@ def same(a, b):
 def main():
     U, order = {}, []
     nspr = 0
-    for f in sorted(glob.glob("work/x/id/sp/*.idd")):
-        b = os.path.basename(f)
+    for b in bundles():
         S, E = load("sp", b), load("us", b)
+        if S is None:
+            S, E = E, None
         for (g, s), L in S.items():
             for k, (t, x0, y0, x1, y1, c) in enumerate(L):
                 if c.size == 0 or c[..., 3].max() < 16:

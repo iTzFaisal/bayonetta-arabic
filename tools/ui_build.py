@@ -1,4 +1,4 @@
-"""Redraw the translated text sprites inside the Spanish UI bundles (.idd)."""
+"""Redraw the translated text sprites inside the UI bundles (.idd): the Spanish ones, or the US one where there is no Spanish version."""
 import collections
 import glob
 import json
@@ -17,7 +17,7 @@ from scipy import ndimage
 sys.path.insert(0, "tools")
 from artext import SS, Font, layout, raster
 from bntx import find_all, swz
-from catalog_ui import path
+from catalog_ui import bundles, path, source
 from idd import sprites
 
 FACE = ("ElMessiri", 600)
@@ -481,7 +481,7 @@ def relocate(cramped, img, touched, final, d, resized):
 
 def build_file(b, uses, A, outdir):
     """uses: {(gid, sprite, k): n}"""
-    d = bytearray(open(path("sp", b), "rb").read())
+    d = bytearray(open(source(b), "rb").read())
     tx = find_all(bytes(d))
     img = [None] * len(tx)
     touched = [None] * len(tx)
@@ -651,9 +651,8 @@ def build_all(outdir, only=None):
 def fix_layouts(rz, outdir):
     """scale every layout element that shows a resized sprite by the same ratio"""
     dims = collections.defaultdict(dict)  # gid -> {file: {sprite: (w, h)}}
-    for f in glob.glob("work/x/id/sp/*.idd"):
-        b = os.path.basename(f)
-        d = open(path("sp", b), "rb").read()
+    for b in bundles():
+        d = open(source(b), "rb").read()
         tx = find_all(d)
         for q, g, s, t, uv in sprites(d):
             dims[g & 0xFFFF].setdefault(b, {}).setdefault(s, ((uv[2] - uv[0]) * tx[t].w, (uv[3] - uv[1]) * tx[t].h))
@@ -678,9 +677,8 @@ def fix_layouts(rz, outdir):
     R = {(f, g, s): v for (g, s), m in rz.items() for f, v in m.items()}
 
     stat = collections.Counter()
-    for f in sorted(glob.glob("work/x/id/sp/*.idd")):
-        b = os.path.basename(f)
-        src = f"{outdir}/{b}" if os.path.exists(f"{outdir}/{b}") else path("sp", b)
+    for b in bundles():
+        src = f"{outdir}/{b}" if os.path.exists(f"{outdir}/{b}") else source(b)
         d = bytearray(open(src, "rb").read())
         pages = collections.defaultdict(list)
         for pg, B, blk in elements(d):
@@ -752,4 +750,4 @@ def elements(d):
 
 
 if __name__ == "__main__":
-    build_all("work/out/id/sp", set(sys.argv[1:]) or None)
+    build_all("work/out/id/us", set(sys.argv[1:]) or None)

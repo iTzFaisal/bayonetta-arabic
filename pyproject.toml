@@ -1,7 +1,7 @@
 [project]
 name = "bayonetta-arabic"
 version = "1.0.0"
-description = "Arabic localization for Bayonetta on Nintendo Switch (replaces Spanish)"
+description = "Arabic localization for Bayonetta on Nintendo Switch (replaces English)"
 readme = "README.md"
 requires-python = ">=3.12,<3.13"
 dependencies = [
